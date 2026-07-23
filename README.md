@@ -21,14 +21,6 @@ Currently focused on:
 
 ---
 
-## Projects
-
-- 🌍 **Destinify** — Travel Booking Platform
-- 🚗 **Premium Car Rental System**
-- 📈 **Crypto Tracker**
-
----
-
 ## A Bit About Me
 
 - 💻 Backend Development is my favorite area.
@@ -37,9 +29,6 @@ Currently focused on:
 - ☕ Coffee + Code = Productivity.
 
 ---
-
-> *"Keep learning. Keep building."*
-
 
 
 ## 🌐 Socials:
