@@ -11,16 +11,13 @@ Currently focused on:
 
 ---
 
-## Tech Stack
+## 🛠️ Tools & Tech
 
-- Java
-- Spring Boot
-- MySQL
-- React
-- HTML, CSS, JavaScript
-- Git & GitHub
-- Docker
-- AWS
+- ☕ Java • Spring Boot • REST APIs
+- 🗄️ MySQL • Oracle SQL
+- ⚛️ React.js
+- 🐳 Docker • AWS
+- 🔧 Git • GitHub • VS Code • Eclipse
 
 ---
 
